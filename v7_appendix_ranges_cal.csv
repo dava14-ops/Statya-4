@@ -1,0 +1,6 @@
+﻿ключ,min,мода,max
+workable_scale,0.8,1.0,1.15
+shift_h,8.0,10.0,12.0
+derate_gas,0.8,0.9,1.0
+p_shaft_kw,90.0,110.0,130.0
+april_start_day,14.0,20.0,27.0
